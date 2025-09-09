@@ -31,8 +31,8 @@ notice
 ├── mapper
 ├── repository
 ├── service
-│   ├── NoticeCommandPort.java // Port(인터페이스)
-│   ├── NoticeQueryPort.java   // Port(인터페이스)
+│   ├── NoticeCommandService.java // Port(인터페이스)
+│   ├── NoticeQueryService.java   // Port(인터페이스)
 │   └── impl
 │       └── NoticeServiceImpl.java // Adapter(구현체)
 └── status
